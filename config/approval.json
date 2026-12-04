@@ -1,0 +1,7 @@
+{
+  "max_steps": 5,
+  "approval": {
+    "get_booking": false,
+    "request_booking_action": true
+  }
+}
